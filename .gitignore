@@ -1,0 +1,15 @@
+/vendor/
+/.idea/
+/.vscode/
+/.env
+/.env.*
+/composer.lock
+/phpunit.xml
+/tests/_output/
+/tests/_support/_generated/
+/.phpunit.result.cache
+/.cache/
+/build/
+/coverage/
+*.log
+*.cache

@@ -1,0 +1,56 @@
+{
+    "name": "layxis/yii2-fancy-zoom",
+    "description": "Yii 2 asset bundle that makes Fancy Zoom's lightbox scripts/styles available via Composer.",
+    "type": "yii2-extension",
+    "keywords": [
+        "yii2",
+        "asset",
+        "fancy-zoom",
+        "lightbox"
+    ],
+    "homepage": "https://github.com/layxis/yii2-fancy-zoom",
+    "license": "MIT",
+    "support": {
+        "issues": "https://github.com/layxis/yii2-fancy-zoom/issues",
+        "source": "https://github.com/layxis/yii2-fancy-zoom"
+    },
+    "require": {
+        "php": ">=7.3.0",
+        "yiisoft/yii2": "~2.0.45"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^9.6"
+    },
+    "scripts": {
+        "test": "phpunit"
+    },
+    "autoload": {
+        "psr-4": {
+            "Layxis\\FancyZoom\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Sun-Choi Yau",
+            "email": "layxis.dev@gmail.com"
+        }
+    ],
+    "config": {
+        "sort-packages": true,
+        "allow-plugins": {
+            "yiisoft/yii2-composer": true
+        },        
+        "process-timeout": 1800,
+        "fxp-asset": {
+            "enabled": false
+        }
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true,
+    "repositories": [
+        {
+            "type": "composer",
+            "url": "https://asset-packagist.org"
+        }
+    ]
+}
